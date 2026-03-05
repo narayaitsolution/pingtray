@@ -5,7 +5,6 @@ __pycache__/
 
 # PyInstaller / Build files
 build/
-dist/
 *.spec
 
 # OS generated files

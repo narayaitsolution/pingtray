@@ -1,0 +1,10 @@
+# key=value
+targets=8.8.8.8,1.1.1.1,server.domain.com
+ping_interval_sec=1.0
+ping_timeout_ms=1000
+
+loss_window_sec=60
+intermittent_loss_threshold=0.10
+
+icon_size=64
+config_reload_sec=3
